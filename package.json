@@ -1,12 +1,13 @@
 {
   "name": "koishi-plugin-auto-exit-group",
   "description": "自动退出未设置群号的群（仅限onebot平台）",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "contributors": [
     "opwop <slhp1013@qq.com>"
   ],
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
+"homepage": "https://github.com/opwop1/koishi-plugin-auto-exit-group",
   "files": [
     "lib",
     "dist"
